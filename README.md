@@ -1,4 +1,4 @@
-# dantoctay
+# DanTocTay
 
 This repository appears to be a web project composed primarily of JavaScript (46.6%), HTML (31.2%), and CSS (22.2%). It includes code for a client-side web application (static site or single-page app). The README below is a starter template — update the sections marked TODO with project-specific details.
 
